@@ -1,0 +1,106 @@
+.influencer{
+    text-align: center;
+    padding: 4rem 2rem;
+    opacity: 0;
+     transform: translateY(40px);
+  transition: 0.7s ease;
+}
+
+.influencer.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.influencer-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+    justify-items: center;
+}
+
+.influencer-card{
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.influencer-card:hover{
+    transform: translateY(-5px);
+}
+
+.influencer-card img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.influencer-card h3{
+    margin: 0.3rem;
+    font-size: 1.2rem;
+}
+
+.influencer-card p{
+    font-size: 0.9rem;
+    color: var(--text);
+    margin-bottom: 0.5rem;    
+}
+
+.influencer-card span{
+    font-weight: bold;
+    color: var(--primary);
+}
+/* Influencer Card Button */
+.influencer-btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: #fff;
+  transition: all 0.3s ease;
+  margin-top: 0.8rem;
+  display: inline-block;
+}
+
+/* Hover effect */
+.influencer-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(238, 9, 121, 0.5);
+  background: linear-gradient(135deg, #ee0979, #ff6a00);
+}
+
+/* Active / click effect */
+.influencer-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 8px rgba(238, 9, 121, 0.4);
+}
+
+
+
+@media (min-width: 768px) {
+  .influencers {
+    padding: 6rem 3rem;
+  }
+
+  .influencer-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .influencer-card p {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .influencers {
+    padding: 6rem 4rem;
+  }
+}

@@ -1,0 +1,72 @@
+.services {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: var(--bg);
+    opacity: 0;
+     transform: translateY(40px);
+  transition: 0.7s ease;
+}
+.services.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.highlight{
+    color: var(--primary);
+}
+.services h2{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.services p{
+    font-size: 1rem;
+    margin-bottom: 3rem;
+    color: var(--text);
+}
+
+.services-grid{
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    justify-content: center;
+    justify-items: center;
+}
+
+/* Service Card */
+
+.service-card{
+    background-color: var(--bg);
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  width: 100%;
+  max-width: 260px;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Servce Icon */
+
+.service-icon{
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.service-icon img{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+}
