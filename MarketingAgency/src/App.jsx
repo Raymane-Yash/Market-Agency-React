@@ -22,7 +22,7 @@ export default function App(){
   return (
     <>
 
-          <Router > {/*basename="/Market-Agency-React" */}
+          <Router basename="/Market-Agency-React"> {/*basename="/Market-Agency-React" */}
         <Navbar dark={dark} onToggleDark={() => setDark(s=>!s)} />
         <Routes>
           <Route path="/" element={<Home dark={dark} />}/>
