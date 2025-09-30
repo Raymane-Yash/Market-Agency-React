@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import heroImg from "./assets/undraw_marketing_vz5j.png";
 import heroImgDark from "./assets/image.png";
 import "./Hero.css";
+import { Link } from "react-router";
 
 
 
@@ -24,8 +25,8 @@ export default function Hero({dark}){
             </p>
 
             <div className="hero-buttons">
-                <a  href="#contact" className="btn-primary">Work With US</a>
-                <a  href="#influencers" className="btn-secondary">Meet Influencers</a>
+                <Link to="/work-with-us" className="btn-primary">Work With US</Link>
+                <Link to="/influencers" className="btn-secondary">Meet Influencers</Link>
             </div>
         </div>
 

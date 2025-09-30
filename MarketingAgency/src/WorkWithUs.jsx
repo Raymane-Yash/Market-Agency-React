@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./WorkWithUsForm.css";
+import "./WorkWithUs.css";
 
 export default function WorkWithUsForm() {
   const [formData, setFormData] = useState({
